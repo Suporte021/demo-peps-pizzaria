@@ -26,7 +26,7 @@ No rodapé aparece o aviso: **Site demonstrativo criado por Kauan Melo**.
 - **CSS**: as cores, o fundo com textura e o layout (`css/style.css` e `css/theme.css`).
 - **JavaScript**: o menu do celular, as animações ao rolar e o carrossel (`js/main.js`).
 - **Imagens**: fotos em **WebP**, leves e com carregamento preguiçoso (`loading="lazy"`).
-- **Hospedagem**: Render, como **Static Site** (site estático). Não precisa de servidor nem de banco de dados.
+- **Hospedagem**: [GitHub Pages](https://suporte021.github.io/demo-peps-pizzaria/), como site estático. Não precisa de servidor nem de banco de dados.
 
 Se você já mexe com Python, pense assim: o HTML é o conteúdo, o CSS é a aparência e o JavaScript é o comportamento. Não há instalação de pacotes.
 
@@ -52,7 +52,4 @@ Depois abra http://localhost:8000
 
 ## Publicar de novo
 
-O site fica no Render como Static Site, ligado à branch `main`. Quando os arquivos da `main` mudam, o Render publica a versão nova sozinho.
-
-- Build command: `echo site pronto`
-- Publish directory: `.`
+O site está publicado em https://suporte021.github.io/demo-peps-pizzaria/, no GitHub Pages, a partir da raiz da branch `main`. Quando os arquivos da `main` mudam, o GitHub publica a versão nova sozinho.
